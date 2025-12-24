@@ -1,0 +1,19 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::       (v3.5.9-SNAPSHOT)
+
+[32m21:07:56.982[0;39m [34mINFO [0;39m [31m[main][0;39m [33mi.a.o.OpenaiApplication[0;39m - Starting OpenaiApplication v0.0.1-SNAPSHOT using Java 21.0.9 with PID 4112 (C:\Madan-Reddy\openai\target\openai-0.0.1-SNAPSHOT.jar started by AVIRAJ in C:\Madan-Reddy\openai)
+[32m21:07:56.983[0;39m [34mINFO [0;39m [31m[main][0;39m [33mi.a.o.OpenaiApplication[0;39m - No active profile set, falling back to 1 default profile: "default"
+[32m21:07:57.831[0;39m [34mINFO [0;39m [31m[main][0;39m [33mo.s.b.w.e.t.TomcatWebServer[0;39m - Tomcat initialized with port 0 (http)
+[32m21:07:57.846[0;39m [34mINFO [0;39m [31m[main][0;39m [33mo.a.c.c.StandardService[0;39m - Starting service [Tomcat]
+[32m21:07:57.848[0;39m [34mINFO [0;39m [31m[main][0;39m [33mo.a.c.c.StandardEngine[0;39m - Starting Servlet engine: [Apache Tomcat/10.1.50]
+[32m21:07:57.869[0;39m [34mINFO [0;39m [31m[main][0;39m [33mo.a.c.c.C.[.[.[/][0;39m - Initializing Spring embedded WebApplicationContext
+[32m21:07:57.869[0;39m [34mINFO [0;39m [31m[main][0;39m [33mo.s.b.w.s.c.ServletWebServerApplicationContext[0;39m - Root WebApplicationContext: initialization completed in 837 ms
+[32m21:07:58.509[0;39m [34mINFO [0;39m [31m[main][0;39m [33mo.s.b.w.e.t.TomcatWebServer[0;39m - Tomcat started on port 50779 (http) with context path '/'
+[32m21:07:58.527[0;39m [34mINFO [0;39m [31m[main][0;39m [33mi.a.o.OpenaiApplication[0;39m - Started OpenaiApplication in 1.929 seconds (process running for 2.417)
